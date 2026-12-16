@@ -30,7 +30,7 @@ const project = {
     layer('grid', 'Grid', 'mosaic', { input: 'below', activity: enters(6) }),
     layer('ghost', 'Ghost', 'step-print', { input: 'below', activity: enters(9) }),
   ],
-  sources: [{ id: 'clip', kind: 'video', path: clip, metadata: null }],
+  sources: [{ id: 'clip', kind: 'video', path: 'clip.mp4', metadata: null }],
   composition: { sourceId: 'clip', audioSourceId: null, width: 640, height: 360, background: '#000000' },
   techniques: [], material, modulations: [], triggers: [],
   timeline: { inSec: null, outSec: null, loop: true, bpm: null, beatOffsetSec: 0, beatsPerBar: 4, markers: [] },

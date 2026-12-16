@@ -89,13 +89,13 @@
     {
       "id": "clip",
       "kind": "video",
-      "path": "/Users/pauavila/Desktop/DEV/MATERIAL/examples/staggered-decay/clip.mp4",
+      "path": "clip.mp4",
       "metadata": null
     },
     {
       "id": "kick",
       "kind": "audio",
-      "path": "/Users/pauavila/Desktop/DEV/MATERIAL/examples/staggered-decay/kick.wav",
+      "path": "kick.wav",
       "metadata": null
     }
   ],
