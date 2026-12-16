@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-14, windows-latest]
+        os: [macos-15, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -28,10 +28,10 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       # The encoder, proxy and probe tests drive a real ffmpeg; without one they skip and the gate is short.
-      - if: matrix.os == 'macos-14'
+      - if: matrix.os == 'macos-15'
         run: brew install ffmpeg
       # macOS also enforces the coverage gate (80% of non-GPU statements, vitest.config.ts).
-      - run: ${{ matrix.os == 'macos-14' && 'npm run coverage' || 'npm test' }}
+      - run: ${{ matrix.os == 'macos-15' && 'npm run coverage' || 'npm test' }}
 
   windows-build:
     needs: test

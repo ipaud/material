@@ -115,7 +115,7 @@
     {
       "id": "clip",
       "kind": "video",
-      "path": "/Users/pauavila/Desktop/DEV/MATERIAL/examples/serial-decay/clip.mp4",
+      "path": "clip.mp4",
       "metadata": null
     }
   ],

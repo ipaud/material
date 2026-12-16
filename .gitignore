@@ -12,3 +12,5 @@ dev-projects/
 examples/staggered-decay/clip.mp4
 examples/staggered-decay/kick.wav
 examples/serial-decay/clip.mp4
+# onboarding videos (533 MB) live outside git
+MATERIAL Tutorial/

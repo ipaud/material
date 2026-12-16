@@ -34,8 +34,8 @@ const project = {
     layer('l3', 'Grid (kick)', 'mosaic', { start: 8, end: null, fadeIn: 2, fadeOut: 0 }),
   ],
   sources: [
-    { id: 'clip', kind: 'video', path: clip, metadata: null },
-    { id: 'kick', kind: 'audio', path: kick, metadata: null },
+    { id: 'clip', kind: 'video', path: 'clip.mp4', metadata: null },
+    { id: 'kick', kind: 'audio', path: 'kick.wav', metadata: null },
   ],
   composition: { sourceId: 'clip', audioSourceId: 'kick', width: 640, height: 360, background: '#000000' },
   techniques: [], material,
