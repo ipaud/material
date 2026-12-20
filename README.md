@@ -16,6 +16,8 @@
   <a href="docs/GETTING_STARTED.md">Getting started</a>
 </p>
 
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a> · <a href="README.ca.md">Català</a></p>
+
 # MATERIAL
 
 A desktop instrument for experimental moving-image design.
@@ -59,7 +61,8 @@ on its own over the network is ask GitHub, at most once a day, whether a newer M
 ## Download
 
 Get the latest build from [Releases](https://github.com/ipaud/material/releases/latest). Each release lists the
-SHA-256 of every file. Once installed, MATERIAL updates itself.
+SHA-256 of every file. On macOS, MATERIAL then updates itself; on Windows it tells you when a newer version is out
+and opens its page.
 
 **macOS (Apple Silicon)** — download `MATERIAL-<version>-arm64.zip`, unzip it and drag `MATERIAL.app` to
 Applications. The app is not signed with an Apple Developer ID, so macOS says it cannot open it: right-click it,
@@ -185,7 +188,7 @@ title bar.
 
 - macOS (Apple Silicon) and Windows (64-bit). The Windows build is new: the suite and a start of the app run on a real Windows machine in CI, but it has had little use by hand.
 - Performance depends on GPU, resolution and active techniques; published measurements use a 1080p composition on Apple Silicon.
-- `.material` projects reference media by absolute path; media is not embedded. Keep source files with the project or relink them after moving it. Unknown project-format versions are refused rather than guessed.
+- `.material` projects do not embed media. Paths are stored relative to the project when the files sit in its folder or below, absolute otherwise: keep media inside the project folder so it travels with it, or relink after moving. Unknown project-format versions are refused rather than guessed.
 - One Output display at a time; live sources cannot be exported to
   sequence/movie; window capture identity must be reselected per session.
 - Live capture depends on operating-system permissions. On macOS, camera access is requested at START; screen/window capture may require System Settings approval and an app relaunch.
