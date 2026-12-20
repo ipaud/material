@@ -1,3 +1,21 @@
+<p align="center">
+  <img src="docs/media/banner.png" alt="MATERIAL: an instrument for experimental moving image. macOS and Windows." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ipaud/material/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ipaud/material?style=flat-square&color=fdc306&labelColor=10100f"></a>
+  <a href="https://github.com/ipaud/material/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ipaud/material/total?style=flat-square&color=fdc306&labelColor=10100f"></a>
+  <img alt="Platforms: macOS Apple Silicon and Windows x64" src="https://img.shields.io/badge/platform-macOS%20arm64%20%C2%B7%20Windows%20x64-fdfcfd?style=flat-square&labelColor=10100f">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/github/license/ipaud/material?style=flat-square&color=fdfcfd&labelColor=10100f"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ipaud/material/releases/latest"><b>Download</b></a> ·
+  <a href="https://material.ipaud.dev">Website</a> ·
+  <a href="https://material.ipaud.dev/tutorials/">Tutorials</a> ·
+  <a href="docs/GETTING_STARTED.md">Getting started</a>
+</p>
+
 # MATERIAL
 
 A desktop instrument for experimental moving-image design.
@@ -13,19 +31,54 @@ Build a visual system. Explore what it can become. Play it.
 SOURCE → TECHNIQUE → MATERIAL → MODULATION → OUTPUT
 ```
 
+<p align="center">
+  <img src="docs/media/demo.webp" alt="MATERIAL playing Liquid Letter in the Play workspace: a wall of letters spelling DRIFT melts along the motion of a noise field" width="720">
+</p>
+
 Everything runs locally. No accounts, no cloud, no telemetry, no media upload. The one thing it does
 on its own over the network is ask GitHub, at most once a day, whether a newer MATERIAL exists
 ([how updates work](docs/UPDATES.md); one menu item turns it off).
 
-## Requirements
+## Screenshots
 
-- macOS on Apple Silicon (built and tested on M-series), or Windows 64-bit (see below)
-- Node 22+
-- FFmpeg and ffprobe on the system. On macOS Homebrew's `ffmpeg` is fine (MATERIAL looks on the PATH and in
-  `~/.local/bin`, `/opt/homebrew/bin`, `/usr/local/bin`, `/usr/bin`). On Windows: `winget install Gyan.FFmpeg`,
-  `choco install ffmpeg` or `scoop install ffmpeg`.
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/shot1.webp" alt="A Voronoi generator rebuilt as clusters of white and grey circles; the Library on the left, the Mosaic parameters on the right and the track's waveform with its beat grid below"><br><sub><b>Build.</b> A Voronoi field rebuilt from circles, with the bass driving their scale. Every parameter is a rule you can move.</sub></td>
+    <td width="50%"><img src="docs/media/shot2.webp" alt="Feedback Zoom pulling a grid into a tunnel of lines, with the Signals panel showing the bass mapped to Zoom"><br><sub><b>Modulation.</b> Feedback Zoom on a grid, pulled by the bass. Any signal can drive any parameter.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/media/shot3.webp" alt="A grid of tiles of moving waves, each showing a different moment, with the detected beat grid on the timeline below"><br><sub><b>Time.</b> Each tile shows a different moment of the source. The beat grid, detected from the audio, sits under it.</sub></td>
+    <td><img src="docs/media/shot4.webp" alt="Drifting Voronoi cells turned into bright magenta, cyan and yellow contours by the Motion RGB technique"><br><sub><b>Motion.</b> Optical flow turns what moves into colour. No tracking model, only movement.</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/media/shot5.webp" alt="The Play workspace: repeated letters spelling WAVE bend through the frame, with four Looks, the DRIFT macro, a pad and bar sync underneath"><br><sub><b>Play.</b> Recall Looks from the keyboard, morph between them, record what you play as a Take.</sub></td>
+    <td><img src="docs/media/shot6.webp" alt="Liquid Letter: a wall of large letters spelling DRIFT melts along the motion of a noise field, and the Technique chain shows Mosaic followed by Flow Displace"><br><sub><b>Chains.</b> Mosaic draws the letters, Flow Displace bends them. Up to three techniques in a row, or start from one of thirteen Recipes.</sub></td>
+  </tr>
+</table>
 
-## Install and run
+## Download
+
+Get the latest build from [Releases](https://github.com/ipaud/material/releases/latest). Each release lists the
+SHA-256 of every file. Once installed, MATERIAL updates itself.
+
+**macOS (Apple Silicon)** — download `MATERIAL-<version>-arm64.zip`, unzip it and drag `MATERIAL.app` to
+Applications. The app is not signed with an Apple Developer ID, so macOS says it cannot open it: right-click it,
+choose **Open**, then **Open** again. Or run this once:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/MATERIAL.app
+```
+
+**Windows (64-bit)** — download `MATERIAL-<version>-win-x64-setup.exe` (installer) or `MATERIAL-<version>-win-x64.zip`
+(portable). The app is not code-signed, so SmartScreen says "Windows protected your PC": **More info → Run anyway**.
+
+**FFmpeg** — MATERIAL uses FFmpeg and ffprobe to read and export video. macOS: `brew install ffmpeg` (MATERIAL looks
+on the PATH and in `~/.local/bin`, `/opt/homebrew/bin`, `/usr/local/bin`, `/usr/bin`). Windows:
+`winget install Gyan.FFmpeg`, `choco install ffmpeg` or `scoop install ffmpeg`.
+
+## Build from source
+
+Requires Node 22+ and FFmpeg (above).
 
 ```bash
 npm install
@@ -35,14 +88,8 @@ npm run dev        # development, with hot reload
 ```bash
 npm run package    # unsigned .app in release/mac-arm64/
 npm run dist       # distributable build
+npm run dist:win   # Windows build (on Windows)
 ```
-
-### Windows
-
-Download `MATERIAL-<version>-win-x64-setup.exe` (installer) or `MATERIAL-<version>-win-x64.zip` (portable) from the
-[latest release](https://github.com/ipaud/material/releases/latest). The app is not code-signed, so SmartScreen says
-"Windows protected your PC": **More info → Run anyway**. Install FFmpeg (above), then start MATERIAL. To build it
-yourself: `npm run dist:win` (on Windows).
 
 Other scripts: `npm test`, `npm run typecheck`, `npm run lint`, `npm run format`.
 
