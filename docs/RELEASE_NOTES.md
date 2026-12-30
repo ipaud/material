@@ -1,5 +1,14 @@
 # Release Notes
 
+## Unreleased
+
+- **Dither.** Ordered (Bayer) dithering: two inks and a fixed grid of dots stand in for every grey. Dot size, a
+  2 × 2, 4 × 4 or 8 × 8 matrix, 2 to 8 levels, and either two inks or the colours of the source.
+- **ASCII.** The image rewritten as text, with four character sets (classic, blocks, lines, digits). Bright areas
+  take heavier characters, in one ink or in the colours of the source.
+- Both can end a technique chain, leave the dark ink transparent to print over the layer below, and follow any
+  signal. Five presets use them: One Bit, Pocket Screen, Two-Ink Print, Terminal and Typed Colour.
+
 ## v0.9.5 — PAUSE KEEPS ITS PLACE
 
 - **Pausing a project with no video or song** (a Recipe, or anything built on generators) sent the clock back to

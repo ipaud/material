@@ -28,8 +28,10 @@ across a 10-minute soak).
 
 | Technique | Family | Primitive | Passes | Persistent state | Params | Presets | Cost |
 |---|---|---|---|---|---|---|---|
+| ASCII | Raster | none | 1 | — | 7 | 2 | not measured |
 | Cellular | Simulation | SIMULATION | 1 | state pair | 6 | 5 | LIGHT |
 | Directional Smear | Motion | FLOW | 1 + flow | flow pair | 3 | 1 | MEDIUM |
+| Dither | Raster | none | 1 | — | 9 | 3 | not measured |
 | Echo | Time | HISTORY | 1 | atlas | 10 | 9 | LIGHT |
 | Feedback Bloom | Feedback | FEEDBACK | 1 + step + blur | ping-pong | 7 | 2 | MEDIUM |
 | Feedback Displace | Feedback | FEEDBACK | 1 + step | ping-pong | 6 | 2 | LIGHT |
@@ -51,6 +53,9 @@ across a 10-minute soak).
 All 20 techniques are deterministic in export: repeat exports are
 byte-identical, and a subrange export reproduces the same global frames as a
 full export. See the determinism matrix below.
+
+Dither and ASCII came after that inventory and are not in its totals: they are pure functions of the current
+frame, with their thresholds and glyphs in a small lookup texture.
 
 ## Generator sources
 

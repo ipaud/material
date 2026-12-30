@@ -1,6 +1,119 @@
 {
   "techniques": [
     {
+      "id": "ascii",
+      "name": "ASCII",
+      "category": "image",
+      "sections": [
+        "Characters",
+        "Sampling",
+        "Inks"
+      ],
+      "params": [
+        {
+          "id": "dotSize",
+          "label": "Dot Size",
+          "type": "number",
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "default": 2,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "charset",
+          "label": "Characters",
+          "type": "select",
+          "options": [
+            "classic",
+            "blocks",
+            "lines",
+            "digits"
+          ],
+          "default": "classic",
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "contrast",
+          "label": "Contrast",
+          "type": "number",
+          "min": 0,
+          "max": 4,
+          "step": 0.01,
+          "default": 1,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "gamma",
+          "label": "Gamma",
+          "type": "number",
+          "min": 0.1,
+          "max": 4,
+          "step": 0.01,
+          "default": 1,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "invert",
+          "label": "Invert",
+          "type": "boolean",
+          "default": false,
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "light",
+          "label": "Light",
+          "type": "select",
+          "options": [
+            "source",
+            "black",
+            "white",
+            "paper",
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "phosphor",
+            "lime",
+            "olive",
+            "blue",
+            "pink"
+          ],
+          "default": "white",
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "dark",
+          "label": "Dark",
+          "type": "select",
+          "options": [
+            "none",
+            "black",
+            "white",
+            "paper",
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "phosphor",
+            "lime",
+            "olive",
+            "blue",
+            "pink"
+          ],
+          "default": "black",
+          "modulatable": false,
+          "randomizable": false
+        }
+      ]
+    },
+    {
       "id": "cellular",
       "name": "Cellular",
       "category": "image",
@@ -118,6 +231,140 @@
           "default": 0.05,
           "modulatable": true,
           "randomizable": true
+        }
+      ]
+    },
+    {
+      "id": "dither",
+      "name": "Dither",
+      "category": "image",
+      "sections": [
+        "Pattern",
+        "Sampling",
+        "Inks"
+      ],
+      "params": [
+        {
+          "id": "dotSize",
+          "label": "Dot Size",
+          "type": "number",
+          "min": 1,
+          "max": 32,
+          "step": 1,
+          "default": 4,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "matrix",
+          "label": "Matrix",
+          "type": "select",
+          "options": [
+            "2",
+            "4",
+            "8"
+          ],
+          "default": "4",
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "levels",
+          "label": "Levels",
+          "type": "number",
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "default": 2,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "spread",
+          "label": "Spread",
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "step": 0.01,
+          "default": 1,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "contrast",
+          "label": "Contrast",
+          "type": "number",
+          "min": 0,
+          "max": 4,
+          "step": 0.01,
+          "default": 1,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "gamma",
+          "label": "Gamma",
+          "type": "number",
+          "min": 0.1,
+          "max": 4,
+          "step": 0.01,
+          "default": 1,
+          "modulatable": true,
+          "randomizable": true
+        },
+        {
+          "id": "invert",
+          "label": "Invert",
+          "type": "boolean",
+          "default": false,
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "light",
+          "label": "Light",
+          "type": "select",
+          "options": [
+            "source",
+            "black",
+            "white",
+            "paper",
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "phosphor",
+            "lime",
+            "olive",
+            "blue",
+            "pink"
+          ],
+          "default": "white",
+          "modulatable": false,
+          "randomizable": true
+        },
+        {
+          "id": "dark",
+          "label": "Dark",
+          "type": "select",
+          "options": [
+            "none",
+            "black",
+            "white",
+            "paper",
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "phosphor",
+            "lime",
+            "olive",
+            "blue",
+            "pink"
+          ],
+          "default": "black",
+          "modulatable": false,
+          "randomizable": false
         }
       ]
     },
@@ -3492,6 +3739,21 @@
       "triggerCount": 0
     },
     {
+      "id": "builtin-one-bit",
+      "name": "One Bit",
+      "category": "Minimal",
+      "techniqueId": "dither",
+      "paramKeys": [
+        "contrast",
+        "dotSize",
+        "gamma",
+        "levels",
+        "matrix"
+      ],
+      "modulationCount": 0,
+      "triggerCount": 0
+    },
+    {
       "id": "builtin-packet-loss",
       "name": "Packet Loss",
       "category": "Digital Damage",
@@ -3565,6 +3827,23 @@
         "decay",
         "mode",
         "stepSec"
+      ],
+      "modulationCount": 0,
+      "triggerCount": 0
+    },
+    {
+      "id": "builtin-pocket-screen",
+      "name": "Pocket Screen",
+      "category": "Analog",
+      "techniqueId": "dither",
+      "paramKeys": [
+        "contrast",
+        "dark",
+        "dotSize",
+        "gamma",
+        "levels",
+        "light",
+        "matrix"
       ],
       "modulationCount": 0,
       "triggerCount": 0
@@ -3944,6 +4223,22 @@
       "triggerCount": 0
     },
     {
+      "id": "builtin-terminal",
+      "name": "Terminal",
+      "category": "Analog",
+      "techniqueId": "ascii",
+      "paramKeys": [
+        "charset",
+        "contrast",
+        "dark",
+        "dotSize",
+        "gamma",
+        "light"
+      ],
+      "modulationCount": 0,
+      "triggerCount": 0
+    },
+    {
       "id": "builtin-time-curtain",
       "name": "Time Curtain",
       "category": "Temporal",
@@ -4051,6 +4346,23 @@
       "triggerCount": 0
     },
     {
+      "id": "builtin-two-ink-print",
+      "name": "Two-Ink Print",
+      "category": "Analog",
+      "techniqueId": "dither",
+      "paramKeys": [
+        "contrast",
+        "dark",
+        "dotSize",
+        "gamma",
+        "levels",
+        "light",
+        "matrix"
+      ],
+      "modulationCount": 1,
+      "triggerCount": 0
+    },
+    {
       "id": "builtin-two-tones",
       "name": "Two Tones",
       "category": "Minimal",
@@ -4063,6 +4375,21 @@
         "scale",
         "spacing",
         "threshold"
+      ],
+      "modulationCount": 0,
+      "triggerCount": 0
+    },
+    {
+      "id": "builtin-typed-colour",
+      "name": "Typed Colour",
+      "category": "Studies",
+      "techniqueId": "ascii",
+      "paramKeys": [
+        "charset",
+        "dark",
+        "dotSize",
+        "gamma",
+        "light"
       ],
       "modulationCount": 0,
       "triggerCount": 0

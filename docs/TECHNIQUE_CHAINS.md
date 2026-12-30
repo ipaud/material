@@ -36,7 +36,8 @@ are not a GPU benchmark.
 | Reaction Diffusion, Cellular                    | Persistent simulation surface                              | Needs explicit stage input and per-stage export stepping                      |
 | Custom shader packs                             | Single-pass fragment shader and source texture             | Candidate for stateless chaining; missing packs must remain safe              |
 
-The requested Dither technique is not registered in this repository yet.
+Dither and ASCII are stateless single passes, so they chain. Put them last: they read whole cells of the previous
+stage, and anything after them breaks the pattern.
 
 Technique definitions now declare chain behavior. Multi-stage assessment
 allows only explicitly classified `stateless` and `flow` stages. Flow stages
@@ -194,5 +195,5 @@ a packaged-device liveness/capacity check, not a performance budget. The two
    Current host remains macOS arm64; local host cannot replace a physical
    Windows machine for interactive/device checks.
 
-Mosaic → Dither waits until Dither exists. Physical MIDI and second-display
+Physical MIDI and second-display
 validation remain Phase K gates.

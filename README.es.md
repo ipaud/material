@@ -127,7 +127,7 @@ Recorrido más largo: [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) (en ing
 | Área         | Estado                                                                                                                              |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Fuentes      | PNG/JPEG/WebP, MP4/MOV (H.264, HEVC), WAV/MP3/AAC/M4A, SVG; y en directo (LIVE): cámara, pantalla, ventana                          |
-| Técnicas     | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation                                                  |
+| Técnicas     | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation, Dither, ASCII                                   |
 | Shaders      | Paquetes de shaders locales: datos + GLSL, sin código de plugin; sus parámetros son controles reales; subconjunto ISF de una pasada |
 | Materiales   | Cuadrado, círculo, línea, punto, rectángulo, triángulo, SVG propio, imagen                                                          |
 | Audio        | Análisis sin conexión: general, RMS, pico, graves, medios, agudos, centroide, flujo, ataques; detección de tempo y tap tempo        |

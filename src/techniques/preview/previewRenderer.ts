@@ -63,6 +63,13 @@ export const PREVIEW_PARAMS: Record<string, ParamRecord> = {
     direction: 'forward',
     interpolate: 0,
   },
+  ascii: { light: 'phosphor' },
+};
+
+/** Sizes in pixels fit the 320 px card only; applying a card must not carry them into the project. */
+const THUMBNAIL_PARAMS: Record<string, ParamRecord> = {
+  dither: { dotSize: 2 },
+  ascii: { dotSize: 1 },
 };
 
 /**
@@ -101,6 +108,7 @@ export class TechniquePreviewRenderer {
     const params: ParamRecord = {
       ...defaultParams(definition),
       ...(PREVIEW_PARAMS[variantId] ?? {}),
+      ...(THUMBNAIL_PARAMS[variantId] ?? {}),
     };
 
     // Prime history exactly as an export would, from procedural timestamps.
