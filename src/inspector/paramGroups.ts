@@ -108,6 +108,14 @@ const PARAM_GROUP: Record<string, ConceptualGroup> = {
   sourceInfluence: 'SAMPLING',
   sourceTint: 'SAMPLING',
 
+  // Raster — the pattern is structure; the inks are what it is printed with.
+  dotSize: 'STRUCTURE',
+  matrix: 'STRUCTURE',
+  charset: 'STRUCTURE',
+  levels: 'SAMPLING',
+  spread: 'SAMPLING',
+  light: 'BEHAVIOR',
+  dark: 'BEHAVIOR',
 };
 
 export interface InspectorGroup {

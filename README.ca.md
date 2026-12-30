@@ -127,7 +127,7 @@ Recorregut més llarg: [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) (en an
 | Àrea        | Estat                                                                                                                               |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Fonts       | PNG/JPEG/WebP, MP4/MOV (H.264, HEVC), WAV/MP3/AAC/M4A, SVG; i en directe (LIVE): càmera, pantalla, finestra                         |
-| Tècniques   | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation                                                  |
+| Tècniques   | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation, Dither, ASCII                                   |
 | Shaders     | Paquets de shaders locals: dades + GLSL, sense codi de plugin; els seus paràmetres són controls reals; subconjunt ISF d'una passada |
 | Materials   | Quadrat, cercle, línia, punt, rectangle, triangle, SVG propi, imatge                                                                |
 | Àudio       | Anàlisi sense connexió: general, RMS, pic, greus, mitjos, aguts, centroide, flux, atacs; detecció de tempo i tap tempo              |

@@ -54,6 +54,20 @@ const CARDS: Card[] = [
     category: 'TIME',
     description: 'Maps image position to different moments in time. One frame becomes a span of seconds.',
   },
+  {
+    id: 'dither',
+    techniqueId: 'dither',
+    name: 'Dither',
+    category: 'IMAGE',
+    description: 'Two inks and a fixed grid of dots stand in for every grey, like an early computer screen.',
+  },
+  {
+    id: 'ascii',
+    techniqueId: 'ascii',
+    name: 'ASCII',
+    category: 'IMAGE',
+    description: 'Rewrites the image as text. Brighter areas take heavier characters.',
+  },
 ];
 
 const CATEGORIES = ['ALL', 'SPACE', 'TIME', 'IMAGE', 'MATERIAL'] as const;

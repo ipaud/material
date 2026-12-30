@@ -36,7 +36,7 @@ const MATERIAL_IDS = new Set(BUILTIN_MATERIALS.map((m) => m.id));
 describe('CE1A preset library', () => {
   it('has 40–60 curated presets with unique ids and names', () => {
     expect(BUILTIN_PRESETS.length).toBeGreaterThanOrEqual(40);
-    expect(BUILTIN_PRESETS.length).toBeLessThanOrEqual(125); // CE1A 60 + feedback 16 + time-field 10 + motion 11 + simulation 11
+    expect(BUILTIN_PRESETS.length).toBeLessThanOrEqual(130); // CE1A 60 + feedback 16 + time-field 10 + motion 11 + simulation 11 + raster 5
     const ids = new Set(BUILTIN_PRESETS.map((p) => p.id));
     const names = new Set(BUILTIN_PRESETS.map((p) => p.name));
     expect(ids.size).toBe(BUILTIN_PRESETS.length);

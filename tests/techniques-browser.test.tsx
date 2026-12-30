@@ -44,7 +44,7 @@ describe('techniques browser', () => {
     expect(screen.getByText('generating previews…')).toBeInTheDocument();
     await screen.findByText('Slit Scan');
     await vi.waitFor(() => expect(screen.queryByText('generating previews…')).not.toBeInTheDocument());
-    expect(document.querySelectorAll('.technique-thumb img')).toHaveLength(5);
+    expect(document.querySelectorAll('.technique-thumb img')).toHaveLength(7);
     expect(h.disposed).toBe(1);
   });
 
@@ -74,7 +74,7 @@ describe('techniques browser', () => {
     const cards = () => [...document.querySelectorAll('.technique-card')].map((c) => c.getAttribute('title'));
     expect(cards()).toEqual(['Apply Mosaic']);
     fireEvent.click(screen.getByRole('button', { name: 'IMAGE' }));
-    expect(cards()).toEqual([]);
+    expect(cards()).toEqual(['Apply Dither', 'Apply ASCII']);
     fireEvent.click(screen.getByRole('button', { name: 'ALL' }));
     fireEvent.click(screen.getByTitle('Apply Step Print'));
     expect(screen.getByTitle('Apply Step Print')).toHaveClass('active');

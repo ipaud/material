@@ -128,7 +128,7 @@ Longer walkthrough: [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md).
 | Area       | Status                                                                                                        |
 | ---------- | ------------------------------------------------------------------------------------------------------------- |
 | Sources    | PNG/JPEG/WebP, MP4/MOV (H.264, HEVC), WAV/MP3/AAC/M4A, SVG — plus LIVE: Camera, Screen, Window                |
-| Techniques | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation                            |
+| Techniques | Mosaic, Temporal Mosaic, Echo, Step Print, Slit Scan, Feedback, Motion, Simulation, Dither, ASCII             |
 | Shaders    | Local shader packs — data + GLSL, no plugin code; parameters become real controls; ISF single-pass subset     |
 | Materials  | Square, Circle, Line, Dot, Rectangle, Triangle, custom SVG, raster image                                      |
 | Audio      | Offline analysis — master, RMS, peak, bass, mids, highs, centroid, flux, onset; tempo detection and tap tempo |

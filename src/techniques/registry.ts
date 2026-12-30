@@ -9,6 +9,7 @@ import { feedbackDefinitions } from './feedback/definitions';
 import { timeFieldDefinition } from './time-field/definition';
 import { motionDefinitions } from './motion/definitions';
 import { simulationDefinitions } from './simulation/definitions';
+import { rasterDefinitions } from './raster/definitions';
 
 const registry = new Map<string, TechniqueDefinition>();
 /** Placeholders are cached so a project's technique identity stays stable
@@ -75,6 +76,7 @@ registerTechnique(timeFieldDefinition);
 // LSB-level noise floor). See docs/GPU_TESTING.md + DECISIONS ADR.
 for (const d of motionDefinitions) registerTechnique(d);
 for (const d of simulationDefinitions) registerTechnique(d);
+for (const d of rasterDefinitions) registerTechnique(d);
 registerTechnique(slitScanDefinition);
 
 /** Techniques that need composition-time frame history. */

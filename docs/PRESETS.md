@@ -14,6 +14,8 @@ Bloom, Channel Ghost…). Melt shipped as a *preset* of Feedback Displace
 (Slow Melt), not an eighth technique — it was a parameter sibling (§38).
 
 
+Dither and ASCII brought five more: One Bit, Pocket Screen, Two-Ink Print, Terminal and Typed Colour.
+
 | Family | Count | Character |
 |---|---|---|
 | Minimal | 5 | Reduction, restraint, near-silence |

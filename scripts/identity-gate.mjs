@@ -16,7 +16,7 @@ const TOL = 2;
 const GREY = 128;
 const DEFAULT_TECHNIQUES = [
   'mosaic', 'echo', 'step-print', 'slit-scan', 'time-field', 'flow-displace', 'motion-rgb',
-  'directional-smear', 'flow-feedback', 'motion-mosh', 'motion-trails',
+  'directional-smear', 'flow-feedback', 'motion-mosh', 'motion-trails', 'dither', 'ascii',
 ];
 const techniques = process.argv.slice(2).length ? process.argv.slice(2) : DEFAULT_TECHNIQUES;
 
